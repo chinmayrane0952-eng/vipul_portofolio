@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-labelledby="title">
+  <title id="title">Mercedes-Benz B.U. Bhandari logo treatment</title>
+  <rect width="360" height="120" rx="24" fill="#ffffff"/>
+  <circle cx="68" cy="60" r="38" fill="none" stroke="#20252b" stroke-width="5"/>
+  <path d="M68 23v39M68 62L38 83M68 62l30 21" fill="none" stroke="#20252b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="125" y="57" fill="#111820" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="500">Mercedes-Benz</text>
+  <text x="127" y="82" fill="#69727a" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2">B.U. BHANDARI</text>
+</svg>

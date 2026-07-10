@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-labelledby="title">
+  <title id="title">Starbucks logo treatment</title>
+  <rect width="360" height="120" rx="24" fill="#ffffff"/>
+  <circle cx="70" cy="60" r="38" fill="#00754a"/>
+  <circle cx="70" cy="60" r="25" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <path d="M53 51c8-17 26-17 34 0M54 69c7 10 25 10 32 0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M70 28l5 13 14-1-11 9 4 13-12-7-12 7 4-13-11-9 14 1z" fill="#ffffff"/>
+  <text x="126" y="69" fill="#111820" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" letter-spacing="1">STARBUCKS</text>
+</svg>
